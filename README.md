@@ -1,3 +1,4 @@
+![A rain-soaked cyberpunk skyline lit in cyan and magenta](./cyberpunk-banner.webp)
 
 <h1 align="center">Hossein</h1>
 
