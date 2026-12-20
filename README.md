@@ -1,13 +1,7 @@
-![A rain-soaked cyberpunk skyline lit in cyan and magenta](./cyberpunk-banner.webp)
+# Hossein
 
-<h1 align="center">Hossein</h1>
-
-<p align="center">Python · Shell · Linux</p>
+Python · Shell · Linux
 
 I build practical tools and explore automation and open-source software.
 
-### Featured projects
-
-- [Doctor Appointment Watcher](https://github.com/hosseinzamaninasab/doctor-appointment-watcher) — a Python tool that watches for appointment openings and sends updates through Telegram.
-- [Game of Life](https://github.com/hosseinzamaninasab/game-of-life) — an implementation of Conway’s cellular automaton in C.
-- [My Dotfiles](https://github.com/hosseinzamaninasab/My-Dot-Files) — configuration files for Vim and Zsh.
+[Book Worm](https://hosseinzamaninasab.github.io/SmartBook/) — a PDF reader for language learning.
